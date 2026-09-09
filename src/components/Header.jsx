@@ -1,10 +1,15 @@
-import logo from '../assets/logo.png';
+import logoAli from '../assets/logo-ali.png';
+import logoSebrae from '../assets/logo-sebrae.png';
 import './header.css';
 
 export default function Header() {
   return (
     <header className="header">
-      <img src={logo} alt="Logo ALI Produtividade e Sebrae" className="header__logo" />
+      <div className="header__badge">
+        <img src={logoAli} alt="ALI Produtividade" className="header__logo header__logo--ali" />
+        <span className="header__divider" aria-hidden="true" />
+        <img src={logoSebrae} alt="Sebrae" className="header__logo header__logo--sebrae" />
+      </div>
     </header>
   );
 }

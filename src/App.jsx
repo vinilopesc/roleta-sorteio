@@ -3,6 +3,7 @@ import Header from './components/Header.jsx';
 import Wheel from './components/Wheel.jsx';
 import ResultReveal from './components/ResultReveal.jsx';
 import ControlPanel from './components/ControlPanel.jsx';
+import Footer from './components/Footer.jsx';
 import './app.css';
 
 export default function App() {
@@ -46,6 +47,7 @@ export default function App() {
           />
         </aside>
       </div>
+      <Footer />
     </>
   );
 }
