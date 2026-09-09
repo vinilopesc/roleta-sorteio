@@ -1,0 +1,33 @@
+.app-layout {
+  display: flex;
+  min-height: calc(100vh - var(--header-height));
+  margin-top: var(--header-height);
+}
+
+.wheel-area {
+  flex: 1 1 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 48px 24px;
+}
+
+.control-area {
+  flex: 0 0 360px;
+  width: 360px;
+  background: var(--color-panel);
+  color: var(--color-panel-text);
+}
+
+@media (max-width: 760px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .control-area {
+    width: 100%;
+    flex: 0 0 auto;
+  }
+}

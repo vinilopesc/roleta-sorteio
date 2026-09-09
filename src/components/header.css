@@ -1,0 +1,25 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px;
+  background: var(--color-panel);
+  color: var(--color-panel-text);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.15);
+}
+
+.header__logo {
+  flex-shrink: 0;
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px 14px;
+}

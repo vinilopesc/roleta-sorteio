@@ -1,0 +1,74 @@
+.wheel-wrap {
+  position: relative;
+  width: min(400px, 90vw);
+  height: min(400px, 90vw);
+}
+
+.wheel-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: pointer;
+  transform-origin: 50% 50%;
+  transition: transform 4200ms cubic-bezier(0.15, 0.65, 0.15, 1);
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.wheel-svg:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+.wheel-pointer {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 14px solid transparent;
+  border-right: 14px solid transparent;
+  border-top: 24px solid var(--color-accent);
+  z-index: 2;
+}
+
+.wheel-hub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  border: none;
+  background: var(--color-accent);
+  color: var(--color-panel-text);
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.2s ease;
+}
+
+.wheel-hub:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+}
+
+.wheel-hub:disabled {
+  background: var(--color-muted);
+  cursor: not-allowed;
+}
+
+.wheel-hub:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wheel-svg {
+    transition-duration: 300ms;
+  }
+}
